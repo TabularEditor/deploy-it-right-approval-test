@@ -1,4 +1,4 @@
-name: Approval gate test
+name: Invoiced Sales CI/CD
 
 on:
   push:
