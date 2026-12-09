@@ -1,0 +1,21 @@
+name: Approval gate test
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  deploy-test-model:
+    name: Deploy model to Test
+    runs-on: ubuntu-24.04
+    environment: Test
+    steps:
+      - run: echo "Placeholder for the deploy to Order to Cash - Test"
+
+  deploy-prod-model:
+    name: Deploy model to Prod
+    needs: deploy-test-model
+    runs-on: ubuntu-24.04
+    environment: Prod
+    steps:
+      - run: echo "Placeholder for the deploy to Order to Cash - Prod"
