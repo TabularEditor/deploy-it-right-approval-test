@@ -5,17 +5,17 @@ on:
     branches: [main]
 
 jobs:
-  deploy-test-model:
-    name: Deploy model to Test
-    runs-on: ubuntu-24.04
-    environment: Test
-    steps:
-      - run: echo "Placeholder for the deploy to Order to Cash - Test"
-
   deploy-prod-model:
     name: Deploy model to Prod
-    needs: deploy-test-model
     runs-on: ubuntu-24.04
     environment: Prod
     steps:
-      - run: echo "Placeholder for the deploy to Order to Cash - Prod"
+      - run: echo "model"
+
+  deploy-prod-report:
+    name: Deploy report to Prod
+    needs: deploy-prod-model
+    runs-on: ubuntu-24.04
+    environment: Prod
+    steps:
+      - run: echo "report"
